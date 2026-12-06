@@ -3,89 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10291f">
-  <title>A little Christmas magic ✨</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
-    :root{--forest:#10291f;--pine:#173c2d;--cream:#fff8e9;--gold:#e9c878;--rose:#cf7471;--muted:#c5c9bb}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--forest);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
-    button,input,textarea{font:inherit}button{cursor:pointer}.snow{position:fixed;inset:0;pointer-events:none;z-index:4;overflow:hidden}.flake{position:absolute;top:-14px;color:#fff;opacity:.8;animation:fall linear infinite;text-shadow:0 0 8px #fff8}@keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(260deg)}}
-    .hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:86px 22px 60px;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 72%,#28513a 0,transparent 48%),linear-gradient(180deg,#10291f,#0d211a)}
-    .hero:before,.hero:after{content:'✦';position:absolute;color:#dbbf74;font-size:18px;animation:twinkle 2.8s ease-in-out infinite alternate}.hero:before{top:22%;left:18%}.hero:after{right:19%;top:35%;animation-delay:1s}@keyframes twinkle{to{opacity:.28;transform:scale(.7)}}
-    .eyebrow{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;font-weight:700}.hero h1{font:600 clamp(3rem,9vw,7rem)/1.02 'Playfair Display',serif;margin:20px 0 14px;max-width:900px}.hero h1 em{color:var(--gold);font-weight:500}.subtitle{color:#d7ddcf;font-size:1.08rem;max-width:500px;line-height:1.7;margin:0 auto 30px}.cta,.small-button{border:0;border-radius:999px;background:var(--gold);color:#1c2c21;padding:14px 24px;font-weight:700;box-shadow:0 8px 28px #0003;transition:.2s}.cta:hover,.small-button:hover{transform:translateY(-2px);box-shadow:0 12px 32px #0005}.scroll{position:absolute;bottom:25px;color:#aeb9aa;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase}.tree{font-size:clamp(5rem,13vw,9rem);margin-top:18px;filter:drop-shadow(0 0 30px #a7d49c33);animation:sway 4s ease-in-out infinite alternate}@keyframes sway{to{transform:rotate(2deg)}}
-    section{padding:92px 22px}.section-inner{width:min(100%,950px);margin:auto}.section-title{font:600 clamp(2.2rem,5vw,3.6rem)/1.12 'Playfair Display',serif;text-align:center;margin:0 0 14px}.section-lede{text-align:center;color:var(--muted);line-height:1.7;margin:0 auto 42px;max-width:580px}.letter-section{background:#f8f0df;color:#23372c}.letter{position:relative;background:#fffaf0;padding:clamp(28px,7vw,64px);max-width:720px;margin:auto;box-shadow:0 22px 55px #09181044;border-radius:4px;transform:rotate(-.3deg)}.letter:before{content:'❧';position:absolute;right:22px;top:10px;font-size:2rem;color:#d8bd83}.letter h2{font:600 clamp(2rem,5vw,3rem) 'Playfair Display',serif;color:#204332;margin:0 0 24px}.letter p{font:1.05rem/1.9 'Playfair Display',serif;color:#4b554a;white-space:pre-line}.signoff{margin-top:30px!important;font-style:italic;color:#8e6255!important}.gallery-section{background:#173729}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.photo{aspect-ratio:4/5;border:1px solid #ffffff25;border-radius:5px;overflow:hidden;background:linear-gradient(145deg,#315742,#203e31);display:grid;place-items:center;color:#cfdbcb;position:relative}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo span{font:italic 1rem 'Playfair Display',serif}.photo:nth-child(2){transform:translateY(22px)}.photo:nth-child(3){transform:translateY(6px)}.controls{margin:55px auto 0;max-width:700px;padding:25px;border:1px solid #ffffff26;border-radius:12px;background:#10291f99}.controls h3{font:600 1.45rem 'Playfair Display',serif;margin:0 0 8px}.controls>p{color:var(--muted);font-size:.9rem;line-height:1.6;margin:0 0 20px}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.75rem;color:#d5ddce;font-weight:700}.field input,.field textarea{width:100%;border-radius:7px;border:1px solid #ffffff30;background:#0c2119;color:var(--cream);padding:11px 12px;outline:none}.field input:focus,.field textarea:focus{border-color:var(--gold)}.field textarea{min-height:88px;resize:vertical}.field input[type=file]{padding:9px}.controls-actions{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}.note{font-size:.78rem;color:#b9c7b7}.surprise-section{text-align:center;background:radial-gradient(ellipse at 50% 100%,#35583c,#10291f 65%)}.surprise-card{max-width:620px;margin:auto}.gift{font-size:5rem;display:inline-block;transition:transform .3s}.gift:hover{transform:rotate(-10deg) scale(1.08)}.surprise-message{font:italic 1.2rem/1.8 'Playfair Display',serif;color:#e5e8d9;min-height:3.6em;margin:24px auto;max-width:500px}.footer{text-align:center;padding:25px;color:#9da99b;font-size:.78rem}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#f8f0df;color:#193426;padding:12px 18px;border-radius:99px;opacity:0;transition:.3s;z-index:10;pointer-events:none;font-size:.85rem}.toast.show{opacity:1;transform:translate(-50%,0)}
-    @media(max-width:650px){.gallery{gap:9px}.photo:nth-child(2){transform:translateY(10px)}.photo:nth-child(3){transform:translateY(3px)}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}section{padding:70px 18px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
-  </style>
+  <meta name="theme-color" content="#fff5f7">
+  <title>surprises ehehehe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="snow" id="snow" aria-hidden="true"></div>
-  <header class="hero" id="top">
-    <div>
-      <div class="eyebrow">A little note from your favorite person</div>
-      <h1>Merry Christmas,<br><em id="heroName">my love</em></h1>
-      <p class="subtitle" id="heroSubtitle">The lights are brighter, the cocoa is sweeter, and everything feels a little more magical with you.</p>
-      <button class="cta" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your Christmas card <span aria-hidden="true"> ↓</span></button>
-      <div class="tree" aria-hidden="true">🎄</div>
-    </div>
-    <div class="scroll">A little Christmas magic awaits</div>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Home"><span class="brand-heart">♡</span> a little something</a>
+    <button class="music-button" id="musicButton" type="button" aria-label="Play music">
+      <span class="music-icon">♫</span><span id="musicLabel">us songs</span>
+    </button>
   </header>
+
   <main>
-    <section class="letter-section" id="letter">
-      <div class="section-inner">
-        <div class="eyebrow" style="text-align:center">Just for you</div>
-        <article class="letter"><h2>To <span id="letterName">my love</span>,</h2><p id="letterMessage">Merry Christmas to the person who makes every ordinary day feel special.
-
-Thank you for your laughter, your kindness, and all the little moments that have become my favorite memories. I hope this season brings you as much joy as you bring to my life.
-
-Here's to more cozy nights, silly adventures, and making beautiful memories together. You are my favorite gift—today and always.</p><p class="signoff">All my love,<br><span id="signature">Your favorite person</span> ♡</p></article>
+    <section class="hero">
+      <div class="eyebrow"><span>✦</span> A CHRISTMAS NOTE FOR YOU <span>✦</span></div>
+      <h1>Merrsys Christmases bu,<br><em id="sanah">my favorite person</em></h1>
+      <p class="intro">ums this whats i mades with ai ofc cause mes stupids buts yess merrys christmasaes idk and i couldnts sees yous so im sads but ehehehe.</p>
+      <a class="discover" href="#gifts">some surprises from mi side <span>↓</span></a>
+      <div class="hero-art" aria-hidden="true">
+        <div class="halo"></div><div class="moon">☾</div>
+        <div class="tree tree-back">✦</div><div class="tree">✧</div>
+        <div class="character"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div><div class="scarf"></div><div class="coat"></div></div>
+        <div class="art-caption">under the same<br>December sky</div>
+        <span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">♡</span>
       </div>
     </section>
-    <section class="gallery-section" id="memories">
-      <div class="section-inner">
-        <h2 class="section-title">Our little moments</h2>
-        <p class="section-lede">A few favorite memories, wrapped up like little gifts. Add your own photos below to make this page yours.</p>
-        <div class="gallery"><div class="photo"><span>Our favorite memory ✨</span></div><div class="photo"><span>That happy day ♡</span></div><div class="photo"><span>More adventures soon 🎄</span></div></div>
-        <div class="controls" id="customize">
-          <h3>Make it yours ✨</h3><p>Change the names and words, then add up to three photos. Everything stays in this browser—nothing is uploaded.</p>
-          <div class="field-grid">
-            <div class="field"><label for="nameInput">Her name</label><input id="nameInput" type="text" placeholder="e.g. Olivia" maxlength="40"></div>
-            <div class="field"><label for="signatureInput">Your name / sign-off</label><input id="signatureInput" type="text" placeholder="e.g. Alex" maxlength="50"></div>
-            <div class="field full"><label for="messageInput">Your letter</label><textarea id="messageInput" placeholder="Write a little Christmas message..."></textarea></div>
-            <div class="field"><label for="photo1">Memory photo 1</label><input id="photo1" type="file" accept="image/*"></div>
-            <div class="field"><label for="photo2">Memory photo 2</label><input id="photo2" type="file" accept="image/*"></div>
-            <div class="field"><label for="photo3">Memory photo 3</label><input id="photo3" type="file" accept="image/*"></div>
-          </div>
-          <div class="controls-actions"><button class="small-button" id="saveButton">Save my changes</button><button class="small-button" id="resetButton" style="background:transparent;color:var(--cream);border:1px solid #ffffff4a;box-shadow:none">Reset</button><span class="note">Tip: upload photos from your phone or computer.</span></div>
-        </div>
-      </div>
-    </section>
-    <section class="surprise-section">
-      <div class="surprise-card"><div class="eyebrow">One last thing…</div><h2 class="section-title" style="margin-top:12px">A little surprise</h2><div class="gift" aria-hidden="true">🎁</div><p class="surprise-message" id="surpriseMessage">There’s no present under the tree that could beat having you in my life. But I might still have something wrapped for you… 😉</p><button class="cta" id="surpriseButton">Tap for a little magic ✨</button></div>
+
+    <section class="gifts-section" id="gifts">
+      <div class="section-heading"><span class="eyebrow">OPEN WHEN YOU'RE READY</span><h2>Three little things, <em>just for you</em></h2><p>Pick a present. Each one has a little something waiting inside.</p></div>
+      <div class="gift-grid" id="giftGrid"></div>
+      <p class="bottom-note">made with all my love <span>♡</span></p>
     </section>
   </main>
-  <footer class="footer">Made with a little extra love this Christmas ♡</footer><div class="toast" id="toast" role="status"></div>
-  <script>
-    const defaultMessage = document.getElementById('letterMessage').textContent;
-    const fields = ['nameInput','signatureInput','messageInput'];
-    const byId = id => document.getElementById(id);
-    function render(data={}) {
-      const name=data.name || 'my love', signature=data.signature || 'Your favorite person';
-      byId('heroName').textContent=name; byId('letterName').textContent=name; byId('signature').textContent=signature;
-      byId('letterMessage').textContent=data.message || defaultMessage;
-      byId('nameInput').value=data.name || ''; byId('signatureInput').value=data.signature || '';
-      byId('messageInput').value=data.message || '';
-      (data.photos || []).forEach((src,i)=>{if(src){const box=document.querySelectorAll('.photo')[i];box.replaceChildren();const img=new Image();img.src=src;img.alt=`Memory photo ${i+1}`;box.append(img)}});
-    }
-    function readSaved(){try{return JSON.parse(localStorage.getItem('christmasWish')||'{}')}catch{return {}}}
-    render(readSaved());
-    document.querySelectorAll('input[type=file]').forEach((input,i)=>input.addEventListener('change',()=>{const file=input.files[0];if(!file)return;if(file.size>4*1024*1024){notify('Please choose a photo under 4 MB.');input.value='';return}const reader=new FileReader();reader.onload=()=>{const data=readSaved();data.photos=data.photos||[];data.photos[i]=reader.result;try{localStorage.setItem('christmasWish',JSON.stringify(data));render(data);notify('Photo added!')}catch{notify('That photo is too large for browser storage—try a smaller image.')}};reader.readAsDataURL(file)}));
-    byId('saveButton').addEventListener('click',()=>{const data=readSaved();data.name=byId('nameInput').value.trim();data.signature=byId('signatureInput').value.trim();data.message=byId('messageInput').value.trim();try{localStorage.setItem('christmasWish',JSON.stringify(data));render(data);notify('Your Christmas card is saved on this device ♡')}catch{notify('Could not save—try smaller photos.')}});
-    byId('resetButton').addEventListener('click',()=>{localStorage.removeItem('christmasWish');document.querySelectorAll('input[type=file]').forEach(x=>x.value='');document.querySelectorAll('.photo').forEach((box,i)=>box.innerHTML=`<span>${['Our favorite memory ✨','That happy day ♡','More adventures soon 🎄'][i]}</span>`);render();notify('Back to the original card.')});
-    function notify(text){const t=byId('toast');t.textContent=text;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)}
-    const lines=['You make my world feel like Christmas morning. ♡','My favorite place is wherever you are.','I love doing life with you—one little adventure at a time.','P.S. Your real present comes with a hug. 🎁'];let surpriseIndex=0;
-    byId('surpriseButton').addEventListener('click',()=>{byId('surpriseMessage').textContent=lines[surpriseIndex++%lines.length];for(let i=0;i<18;i++){const s=document.createElement('span');s.textContent=['✦','❄','♥'][Math.floor(Math.random()*3)];s.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:${Math.random()*70+10}vh;color:${['#e9c878','#fff8e9','#cf7471'][Math.floor(Math.random()*3)]};font-size:${14+Math.random()*22}px;pointer-events:none;z-index:8;transition:transform 1.5s,opacity 1.5s`;document.body.append(s);requestAnimationFrame(()=>{s.style.transform=`translate(${Math.random()*120-60}px,${Math.random()*160-80}px) rotate(180deg)`;s.style.opacity='0'});setTimeout(()=>s.remove(),1600)}});
-    const snow=byId('snow');for(let i=0;i<45;i++){const f=document.createElement('span');f.className='flake';f.textContent='❄';f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*12)+'px';f.style.animationDuration=(7+Math.random()*12)+'s';f.style.animationDelay=(-Math.random()*18)+'s';snow.append(f)}
-  </script>
+
+  <div class="modal" id="giftModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" type="button" aria-label="Close" data-close>×</button>
+      <div class="modal-kicker">A LITTLE PRESENT FOR YOU</div>
+      <h2 id="modalTitle"></h2><div class="modal-content" id="modalContent"></div>
+      <p class="modal-signoff">always yours <span>♡</span></p>
+    </section>
+  </div>
+  <audio id="song" loop preload="none"></audio>
+  <script src="script.js"></script>
 </body>
 </html>
